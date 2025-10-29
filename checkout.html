@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout | Lucia</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components/checkout.css" />
+</head>
+<body>
+
+  <main class="checkout-container">
+    <h1>Checkout</h1>
+
+    <form id="checkout-form" class="checkout-form">
+      <label>
+        Full Name:
+        <input type="text" name="name" required />
+      </label>
+
+      <label>
+        Email Address:
+        <input type="email" name="email" required />
+      </label>
+
+      <label>
+        Shipping Address:
+        <textarea name="address" rows="3" required></textarea>
+      </label>
+
+      <label>
+        Payment Method:
+        <select name="payment" required>
+          <option value="cod">Cash on Delivery</option>
+          <option value="card">Credit/Debit Card</option>
+        </select>
+      </label>
+
+      <button type="submit" class="checkout-btn">Place Order</button>
+    </form>
+  </main>
+
+  <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Invoice | Lucia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components/invoice.css" />
+</head>
+<body>
+
+  <main id="invoice-card" class="invoice-card">
+    <h1>♡ Invoice</h1>
+
+    <!-- Address Section -->
+    <section class="address-section">
+      <div class="billing">
+        <h3>Billing Address</h3>
+        <p id="billing-name"></p>
+        <p id="billing-address"></p>
+      </div>
+      <div class="delivery">
+        <h3>Delivery Address</h3>
+        <p id="delivery-name"></p>
+        <p id="delivery-address"></p>
+      </div>
+    </section>
+
+    <!-- Product Table -->
+    <table class="invoice-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Qty</th>
+          <th>Unit Price</th>
+          <th>Total Price</th>
+        </tr>
+      </thead>
+      <tbody id="invoice-items">
+        <!-- Injected by JS -->
+      </tbody>
+    </table>
+
+    <!-- Summary Section -->
+    <section class="summary">
+      <p><strong>Invoice No.:</strong> <span id="invoice-no"></span></p>
+      <p><strong>Date:</strong> <span id="invoice-date"></span></p>
+      <p><strong>Total Price:</strong> Rs. <span id="total-amount"></span></p>
+    </section>
+
+    <!-- Footer -->
+    <p class="message">You can add a special message here or leave it blank</p>
+    <p class="brand">Lucia Store • Legal Address: Anywhere, 00000 City</p>
+
+    <!-- Buttons -->
+    <div class="button-group">
+      <button id="download-btn">📸 Download Screenshot</button>
+      <button onclick="window.print()">🖨️ Print Invoice</button>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="js/invoice.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components/cart.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+   <header>
+    <nav class="navbar">
+      <!-- Logo -->
+      <div class="navbar-logo">
+        <img src="images/logo.png" alt="Lucia Logo" />
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="navbar-links">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="shop.html"><i class="fas fa-store"></i> Shop</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a>
+        <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="navbar-search">
+        <input type="search" placeholder="Search..." />
+        <button><i class="fas fa-search"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="cart-container">
+    <h1>Your Shopping Cart</h1>
+
+    <div id="empty-cart" class="empty-cart">
+      <p>Your cart is empty.</p>
+      <a href="shop.html" class="hero-btn">Go Shopping</a>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+      <!-- Cart items will be injected here -->
+    </div>
+
+    <div class="cart-summary">
+      <h2>Total: Rs. <span id="total-price">0</span></h2>
+      <button class="hero-btn">Checkout</button>
+    </div>
+  </main>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

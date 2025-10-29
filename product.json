@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Floral Maxi Dress",
+    "image": "images/products/floral-maxi.jpg",
+    "price": 4200,
+    "salePrice": 3500,
+    "category": "Women",
+    "description": "A stylish floral maxi dress perfect for summer occasions."
+  },
+  {
+    "id": 2,
+    "name": "Men’s Denim Jacket",
+    "image": "images/products/denim-jacket.jpg",
+    "price": 5500,
+    "salePrice": null,
+    "category": "Men",
+    "description": "Classic blue denim jacket for everyday wear."
+  },
+  {
+    "id": 3,
+    "name": "Kids Cotton Kurta",
+    "image": "images/products/kids-kurta.jpg",
+    "price": 1800,
+    "salePrice": 1600,
+    "category": "Kids",
+    "description": "Soft and breathable cotton kurta for kids."
+  },
+  {
+    "id": 4,
+    "name": "Abaya with Lace Work",
+    "image": "images/products/abaya-lace.jpg",
+    "price": 6200,
+    "salePrice": 5990,
+    "category": "Women",
+    "description": "Elegant abaya with delicate lace detailing for formal wear."
+  },
+  {
+    "id": 5,
+    "name": "T-Shirt Combo Pack",
+    "image": "images/products/tshirt-combo.jpg",
+    "price": 3000,
+    "salePrice": 2500,
+    "category": "Men",
+    "description": "Pack of 3 casual round-neck t-shirts."
+  },
+  {
+    "id": 6,
+    "name": "T-Shirt  Pack",
+    "image": "images/products/tshirt.jpg",
+    "price": 4000,
+    "salePrice": 3500,
+    "category": "Men",
+    "description": "Pack of 3 casual round-neck t-shirts."
+  }
+  ,
+  {
+    "id": 7,
+    "name": "Cotton-blazer",
+    "image": "images/products/cotton-blazer.jpg",
+    "price": 5000,
+    "salePrice": 4500,
+    "category": "Men",
+    "description": "Stylish cotton blazer for formal occasions."
+  }
+  ,
+  {
+    "id": 8,
+    "name": "Tulle Prom Dress",
+    "image": "images/products/tulle-prom-dress.jpg",
+    "price": 9000,
+    "salePrice": 8500,
+    "category": "Women",
+    "description": "Elegant tulle prom dress for special occasions."
+  }
+  ,
+  {
+    "id": 9,
+    "name": "Pakistani kameez Shalwar",
+    "image": "images/products/pakistani-kameez.jpg",
+    "price": 3000,
+    "salePrice": 2500,
+    "category": "Women",
+    "description": "Casual wear Pakistani kameez shalwar."
+  }
+]
